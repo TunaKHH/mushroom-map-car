@@ -2,7 +2,7 @@
 
 單檔 HTML 網頁小遊戲：扮演傳聞中的「移動式地圖車」收集地圖碎片到 100%，同時避開熱心民眾錄影檢舉。手機用觸控搖桿，桌機用 WASD／方向鍵。
 
-- 正式網址：https://map-car.tuna-hub.com（Pages 預設網址 https://mushroom-map-car.pages.dev 也能開）
+- 正式網址：https://mapcar.tuna-hub.com（Pages 預設網址 https://mushroom-map-car.pages.dev 也能開）
 - 遊戲本體：[public/index.html](public/index.html)（沒有建置步驟，直接用瀏覽器開也能玩）
 - 改版驗收：[驗收清單-game-ui-ux-feel.md](驗收清單-game-ui-ux-feel.md)
 
@@ -22,5 +22,5 @@ pnpm run deploy
 - 上傳 `public/` 到 Pages 專案 `mushroom-map-car`（設定在 [wrangler.jsonc](wrangler.jsonc)）。
 - 在 `main` 分支執行會更新正式網址；在其他分支執行會產生該分支的預覽網址，正式網址維持原樣。
 - 部署用 `wrangler pages deploy`：`cf` CLI（v1.0.0-beta.12）只支援部署到 Workers，對 Pages 專案會回報 `Legacy Pages is not supported`。
-- 自訂網域 `map-car.tuna-hub.com`：掛在 Pages 專案的 Custom domains，DNS 是 tuna-hub.com 區域的 proxied CNAME，指向 `mushroom-map-car.pages.dev`。
+- 自訂網域 `mapcar.tuna-hub.com`：掛在 Pages 專案的 Custom domains，DNS 是 tuna-hub.com 區域的 proxied CNAME，指向 `mushroom-map-car.pages.dev`。
 - 第一次在新機器部署前先跑 `pnpm exec wrangler whoami` 確認已登入 Cloudflare 帳號。
