@@ -24,3 +24,7 @@ pnpm run deploy
 - 部署用 `wrangler pages deploy`：`cf` CLI（v1.0.0-beta.12）只支援部署到 Workers，對 Pages 專案會回報 `Legacy Pages is not supported`。
 - 自訂網域 `mapcar.tuna-hub.com`：掛在 Pages 專案的 Custom domains，DNS 是 tuna-hub.com 區域的 proxied CNAME，指向 `mushroom-map-car.pages.dev`。
 - 第一次在新機器部署前先跑 `pnpm exec wrangler whoami` 確認已登入 Cloudflare 帳號。
+
+## 授權
+
+程式碼採 [MIT License](LICENSE)。字型使用 Google Fonts 的 Noto Sans TC（SIL Open Font License）。
