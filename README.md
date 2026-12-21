@@ -12,7 +12,6 @@
 
 貼著正規街景車開，民眾會搞混跑去錄錯台；被錄影時檢舉值上升，滿了就被檢舉成功。
 
-- 正式網址：https://mapcar.tuna-hub.com（Pages 預設網址 https://mushroom-map-car.pages.dev 也能開）
 - 遊戲本體：[public/index.html](public/index.html)（沒有建置步驟，直接用瀏覽器開也能玩）
 - 改版驗收：[驗收清單-game-ui-ux-feel.md](驗收清單-game-ui-ux-feel.md)
 
