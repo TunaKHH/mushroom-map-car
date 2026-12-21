@@ -2,6 +2,16 @@
 
 單檔 HTML 網頁小遊戲：扮演傳聞中的「移動式地圖車」收集地圖碎片到 100%，同時避開熱心民眾錄影檢舉。手機用觸控搖桿，桌機用 WASD／方向鍵。
 
+**▶ 直接玩：https://mapcar.tuna-hub.com**
+
+![桌機遊戲畫面：民眾圍著正規街景車搞混「到底哪台才是香菇車？」，香菇車趁機從左邊溜走](docs/screenshots/desktop-gameplay.png)
+
+| 開始畫面（手機） | 遊戲中（手機） |
+|:---:|:---:|
+| <img src="docs/screenshots/mobile-start.png" width="300" alt="手機開始畫面：背景即時演示遊戲世界"> | <img src="docs/screenshots/mobile-gameplay.png" width="300" alt="手機遊戲中：民眾認出香菇車，檢舉值上升"> |
+
+貼著正規街景車開，民眾會搞混跑去錄錯台；被錄影時檢舉值上升，滿了就被檢舉成功。
+
 - 正式網址：https://mapcar.tuna-hub.com（Pages 預設網址 https://mushroom-map-car.pages.dev 也能開）
 - 遊戲本體：[public/index.html](public/index.html)（沒有建置步驟，直接用瀏覽器開也能玩）
 - 改版驗收：[驗收清單-game-ui-ux-feel.md](驗收清單-game-ui-ux-feel.md)
