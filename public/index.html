@@ -873,6 +873,10 @@
     border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 14px;font-size:.8rem;
     backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
   }
+  /* 膠囊固定是深色底，按鍵標籤用固定的淺色鍵帽，別跟主題的 --chip（淺色主題是淺底）走 */
+  .ctrl-hint kbd{
+    background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.32);color:#ffffff;
+  }
   @media (max-width:900px){ .ctrl-hint{display:none} }
   /* 視覺替代震動層：iOS 不支援 navigator.vibrate，改用畫面邊緣光暈／閃光補回饋。
      蓋在 HUD 與彈窗之上（只吃邊緣、中心透明），不攔截觸控；顏色與強度由 JS 依事件分級設定 */
